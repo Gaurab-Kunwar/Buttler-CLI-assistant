@@ -1,31 +1,35 @@
-# Buttler CLI assistant
--It is a simple CLI assistant with fix command structure build in python
+# 🎩 Buttler — CLI Assistant
+
+A simple command-line assistant with a clean command structure, built in Python.
 
 ## Features
-**Set a timer**
-**Add a reminder**
-**Open APPS**
-**Fetch Weather data**
-**Get a Joke**
-**Get a motivational quote**
+- ⏱ Set a timer
+- 🔔 Add a reminder  
+- 🌐 Open apps and websites
+- 🌤 Fetch weather data
+- 😄 Get a random joke
+- 💭 Get a motivational quote
 
-## How to Setup
+## Installation
 ```bash
+git clone https://github.com/Gaurab-Kunwar/Buttler
 cd Buttler
-chmod +x install.sh
 ./install.sh
 ```
 
-## Commands 
-``` bash
-buttler --help # show all the commands
-buttler open # eg : buttler open Youtube
-buttler joke # Get a random joke
-buttler timer duration # eg: buttler timer 10s,20m or 1h 
-buttler remind duration message # eg : buttler remind 10m "push code"
-buttler weather # get current weather -c for specific city
+## Commands
+```bash
+buttler --help                        # show all commands
+buttler open youtube                  # open a site or app
+buttler joke                          # get a random joke
+buttler quote                         # get a motivational quote
+buttler timer 25m                     # timer (s, m, h supported)
+buttler remind 10m "push code"        # reminder with message
+buttler weather                       # weather in Kathmandu
+buttler weather -c Pokhara            # weather in specific city
 ```
-## Tech used
-- python
-- click
-- request
+
+## Tech Used
+- Python
+- Click
+- Requests
